@@ -1,0 +1,64 @@
+arithmetic-llm-lora-rank/
+├── arithmetic_llm/
+│   ├── __init__.py
+│   ├── arithmetic_tokenizer.py
+│   ├── arithmetic_verifier.py
+│   ├── check_sequence_lengths.py
+│   ├── corpus_generator.py
+│   ├── data_loader.py
+│   ├── diagnose_speed.py
+│   ├── evaluator.py
+│   ├── generate_corpus.py
+│   ├── generate_foundational_plaintext.py
+│   ├── generate_instruction_corpus_mixed.py
+│   ├── generator.py
+│   ├── grpo_config.py
+│   ├── grpo_trainer.py
+│   ├── interactive_solver.py
+│   ├── lora_config.py
+│   ├── lora_layer.py
+│   ├── lora_utils.py
+│   ├── merge_lora_adapter.py
+│   ├── plot_rank_tradeoff.py
+│   ├── print_token_table.py
+│   ├── rank_benchmark.py
+│   ├── run_evaluation.py
+│   ├── run_evaluator_tests.py
+│   ├── run_foundational_training.py
+│   ├── run_grpo_training.py
+│   ├── run_instruction_training.py
+│   ├── run_instruction_training_lora.py
+│   ├── run_interactive.py
+│   ├── show_operator_hardcoding.py
+│   ├── show_token_table.py
+│   ├── test_eos_truncation.py
+│   ├── train_foundational.py
+│   ├── train_grpo.py
+│   ├── train_instruction.py
+│   ├── train_instruction_lora.py
+│   ├── train_tokenizer.py
+│   ├── training_config.py
+│   └── transformer_model.py
+├── data/
+│   ├── tokenizer/
+│   └── README.md
+├── docs/
+│   ├── figures/
+│   │   ├── Figure1_Rank_vs_Task_Performance.png
+│   │   ├── Figure2_Rank_vs_Inference_Speed_TokensPerSec.png
+│   │   └── Figure3_Validation_Loss_vs_Epoch.png
+│   ├── NOTES.md
+│   └── QUICK_START_SUMMARY.md
+├── plots/
+├── reports/
+│   ├── LoRA_Rank_Analysis_Technical_Report.docx
+│   └── LoRA_Rank_Analysis_Technical_Report.pdf
+├── results/
+├── scripts/
+│   ├── run_merged_eval.sh
+│   └── run_rank_benchmark.sh
+├── .gitignore
+├── pyproject.toml
+├── README.md
+├── requirements.txt
+└── UPSTREAM_README.md

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arithmetic-llm-lora-rank"
+version = "0.1.0"
+description = "LoRA rank trade-off analysis for an arithmetic LLM (performance vs inference speed)"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "pandas",
+  "matplotlib",
+  "tqdm",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["arithmetic_llm*"]
